@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Autobattler",
+  "description": "An autobattler game where you assemble item builds to fight against AI opponents. The AI learns from the builds of previous players. The app also features Gemini-powered analysis to help you strategize and create epic battle commentaries.",
+  "requestFramePermissions": []
+}
